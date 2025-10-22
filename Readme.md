@@ -1,0 +1,1 @@
+Esses Códigos irão mostrar o projeto da BETH: sua IA de cuidado. 
